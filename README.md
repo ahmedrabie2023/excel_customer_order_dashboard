@@ -1,5 +1,7 @@
 # Customer order dashboard (Excel)
 
+![Dashboard preview](preview.png)
+
 A one-page sales dashboard built in Excel on a Power Pivot model. It covers 60,398 order lines from 2010 to 2014 and breaks sales, cost and profit down by year, month, state, shipping method, customer profile and sales rep.
 
 **File:** `customer_order.xlsx`
